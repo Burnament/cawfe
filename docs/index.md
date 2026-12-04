@@ -1,17 +1,26 @@
-<div class="eyebrow">BURNAMENT / MODEL REPOSITORY TEMPLATE</div>
+<div class="eyebrow">BURNAMENT / CAWFE</div>
 
-# Different fire models.<br>Shared evidence.
+# CAWFE
 
-Compare how simulated fires grow, one perimeter at a time. This repository connects
-model-specific computation to a common record of inputs, geometry and reproducibility.
+**Coupled weather–wildland fire environment.** The Coupled Atmosphere-Wildland Fire Environment model links a numerical atmospheric model with fire growth to investigate fire–weather feedbacks. Janice Coen’s 2013 technical note documents the system.
 
-[Run the example](getting-started.md){ .md-button .md-button--primary }
-[Read the contract](contract.md){ .md-button }
+[Model guide](model.md){ .md-button .md-button--primary }
+[Research & citations](literature.md){ .md-button }
 
-!!! info "Template status · synthetic demonstration"
-    No fire simulator or real observations are bundled. Example polygons demonstrate
-    the pipeline; they do not measure model skill. Cloud execution and lake uploads
-    require configuration in each model repository.
+## How this model works
+
+CAWFE couples the Clark–Hall atmospheric model with a surface fire-spread representation. Fire heat release modifies local flow, and the resulting winds alter subsequent spread.
+
+**Comparison context.** This is a distinct system from WRF-SFIRE and WRF-Fire. Case-study reconstructions illuminate coupled mechanisms but do not establish transferable forecasting accuracy across all conditions.
+
+[Upstream documentation and software](model.md#authoritative-starting-points)
+
+!!! info "Integration status · shared tools ready"
+    This is the Burnament model integration repository, separate from upstream
+    CAWFE. Native simulator execution is not implemented here. The example below
+    uses synthetic polygons and does not measure CAWFE skill.
+
+[Run the contract example](getting-started.md) · [Read the shared contract](contract.md)
 
 ## From inputs to comparison
 
@@ -35,7 +44,7 @@ model-specific computation to a common record of inputs, geometry and reproducib
 
 </div>
 
-## A visible chain of evidence
+## Synthetic interchange demonstration
 
 The demonstration grows a square from 100 to 300 metres on a side. Its area increases
 from 10,000 to 90,000 m² while its perimeter increases from 400 to 1,200 m.
@@ -51,4 +60,4 @@ The shared layer produces comparable metrics and a provenance-preserving bundle.
 The tournament analysis must also match scenario, observation time, resolution and
 measurement conventions before drawing conclusions.
 
-[Set up a model repository](getting-started.md) · [Data lake and operations](operations.md)
+[Set up this model integration](getting-started.md) · [Data lake and operations](operations.md)

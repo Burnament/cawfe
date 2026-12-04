@@ -1,0 +1,29 @@
+openalex_id,doi,title,year,authors
+https://openalex.org/W2005089486,https://doi.org/10.1175/jamc-d-12-023.1,WRF-Fire: Coupled Weather–Wildland Fire Modeling with the Weather Research and Forecasting Model,2012,Janice L. Coen; Marques Cameron; John G. Michalakes; Edward G. Patton; Philip J. Riggan; Kara M. Yedinak
+https://openalex.org/W2181985981,,Remote sensing fire and fuels in southern California,2011,Philip J. Riggan; Lynn Wolden; Bob Tissell; David R. Weise; Janice L. Coen
+https://openalex.org/W2086763105,https://doi.org/10.1139/x07-094,Reformulation of Rothermel’s wildland fire behaviour model for heterogeneous fuelbedsThis article is one of a selection of papers published in the Special Forum on the Fuel Characteristic Classification System.,2007,David Sandberg; Cynthia L. Riccardi; Mark D. Schaaf
+https://openalex.org/W2142442301,https://doi.org/10.1175/bams-88-9-1369,Observing the Dynamics of Wildland Grass Fires: FireFlux—A Field Validation Experiment,2007,Craig B. Clements; Shiyuan Zhong; Scott L. Goodrick; Ju Li; Brian E. Potter; Xindi Bian; Warren E. Heilman; Joseph J. Charney; Ryan Perna; Meongdo Jang; Dae-Gyun Lee; M. Patel; Susan Street; Glenn Aumann
+https://openalex.org/W2020969917,https://doi.org/10.1016/j.proci.2006.07.222,Experimental study and large eddy simulation of effect of terrain slope on marginal burning in shrub fuel beds,2006,Xiangyang Zhou; Shankar Mahalingam; David R. Weise
+https://openalex.org/W1571411223,https://doi.org/10.2737/rmrs-gtr-153,Standard fire behavior fuel models: a comprehensive set for use with Rothermel's surface fire spread model,2005,Joe H. Scott; Robert E. Burgan
+https://openalex.org/W2107625306,https://doi.org/10.1071/wf04047,Simulation of the Big Elk Fire using coupled atmosphere–fire modeling,2005,Janice L. Coen
+https://openalex.org/W2029012701,https://doi.org/10.1175/1520-0450(2004)043<1241:iiocdd>2.0.co;2,Infrared Imagery of Crown-Fire Dynamics during FROSTFIRE,2004,Janice L. Coen; Shankar Mahalingam; John W. Daily
+https://openalex.org/W1561894209,https://doi.org/10.1071/wf03043,Description of a coupled atmosphere–fire model,2004,Terry L. Clark; Janice L. Coen; Don J. Latham
+https://openalex.org/W1998422116,https://doi.org/10.4324/9780203407219,Boundary Layer Climates,2002,T. R. Oke
+https://openalex.org/W2162886934,https://doi.org/10.1139/x00-032,Prediction of diurnal change in 10-h fuel stick moisture content,2000,Ralph M. Nelson
+https://openalex.org/W1531419578,https://doi.org/10.2737/rmrs-rp-4,FARSITE: Fire Area Simulator-model development and evaluation,1998,Mark A. Finney
+https://openalex.org/W2165515076,https://doi.org/10.1175/1520-0469(1997)054<1795:titoli>2.0.co;2,Terrain-Induced Turbulence over Lantau Island: 7 June 1994 Tropical Storm Russ Case Study,1997,Terry L. Clark; Teddie L. Keller; Janice L. Coen; Peter P. Neilley; Hsiao‐ming Hsu; William D. Hall
+https://openalex.org/W1964653424,https://doi.org/10.1175/1520-0450(1996)035<1040:tdoscv>2.0.co;2,"The Design of Smooth, Conservative Vertical Grids for Interactive Grid Nesting with Stretching",1996,Terry L. Clark; William D. Hall
+https://openalex.org/W1956270533,https://doi.org/10.5065/d67w694v,Source Code Documentation for the Clark-Hall Cloud-scale Model Code Version G3CH01,1996,"Clark, Terry; Hall, William; Coen, Janice"
+https://openalex.org/W2176221034,https://doi.org/10.1175/1520-0450(1996)035<0875:acamcf>2.0.co;2,A Coupled Atmosphere–Fire Model: Convective Feedback on Fire-Line Dynamics,1996,Terry L. Clark; Mary Ann Jenkins; Janice L. Coen; David R. Packham
+https://openalex.org/W2131363206,https://doi.org/10.1071/wf9960177,A Coupled Atmosphere-Fire Model: Role of the Convective Froude Number and Dynamic Fingering at the Fireline,1996,TL Clark; MA Jenkins; Janice L. Coen; David R. Packham
+https://openalex.org/W2150479603,https://doi.org/10.1071/wf9950173,Calibration of a Large Fuel Burnout Model,1995,Frank A. Albini; JK Brown; ED Reinhardt; Roger D. Ottmar
+https://openalex.org/W1975249766,https://doi.org/10.1175/1520-0469(1984)041<0329:sdwcit>2.0.co;2,Severe Downslope Windstorm Calculations in Two and Three Spatial Dimensions Using Anelastic Interactive Grid Nesting: A Possible Mechanism for Gustiness,1984,Terry L. Clark; Richard D. Farley
+https://openalex.org/W2170611232,https://doi.org/10.2737/int-gtr-122,Aids to determining fuel models for estimating fire behavior,1982,Hal E. Anderson
+https://openalex.org/W2055986463,https://doi.org/10.1111/j.1442-9993.1980.tb01243.x,McArthur's fire‐danger meters expressed as equations,1980,Ian R. Noble; A. Malcolm Gill; G. A. V. BARY
+https://openalex.org/W2045356894,https://doi.org/10.1175/1520-0469(1979)036<2191:nswatd>2.0.co;2,Numerical Simulations with a Three-Dimensional Cloud Model: Lateral Boundary Condition Experiments and Multicellular Severe Storm Simulations,1979,Terry L. Clark
+https://openalex.org/W2163324173,https://doi.org/10.1139/x77-004,Conditions for the start and spread of crown fire,1977,C. E. Van Wagner
+https://openalex.org/W133894003,,Estimating wildfire behavior and effects,1976,Frank A. Albini
+https://openalex.org/W37217007,https://doi.org/10.2737/int-rp-115,A mathematical model for predicting fire spread in wildland fuels,1972,Richard C. Rothermel
+https://openalex.org/W2168795429,https://doi.org/10.1175/1520-0493(1963)091<0099:gcewtp>2.3.co;2,GENERAL CIRCULATION EXPERIMENTS WITH THE PRIMITIVE EQUATIONS: I. THE BASIC EXPERIMENT*,1963,Joseph Smagorinsky
+https://openalex.org/W1966890000,https://doi.org/10.1175/1520-0469(1962)019<0173:saodas>2.0.co;2,Scale Analysis of Deep and Shallow Convection in the Atmosphere,1962,Yoshimitsu Ogura; Norman A. Phillips
+https://openalex.org/W2003988906,https://doi.org/10.3402/tellusb.v14i2.13034,On the numerical simulation of buoyant convection,1962,Douglas K. Lilly

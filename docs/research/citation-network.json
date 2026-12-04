@@ -1,0 +1,1762 @@
+{
+  "schema_version": "1.0.0",
+  "model_id": "cawfe",
+  "retrieved_at": "2026-12-04T18:24:07.840514+00:00",
+  "scope": "One hop backward and forward from the explicitly listed seed works. No recursive expansion or claim of all model literature.",
+  "sources": {
+    "OpenAlex": "https://docs.openalex.org/",
+    "Crossref": "https://www.crossref.org/documentation/retrieve-metadata/rest-api/"
+  },
+  "rights": "OpenAlex metadata: CC0. Crossref bibliographic metadata: generally reusable; individual deposited reference strings may have third-party terms. No abstracts, article full text or model data downloaded.",
+  "limitations": [
+    "Index coverage and reference resolution are incomplete, particularly non-DOI reports and manuals.",
+    "Citation edges are index assertions, not evidence of model use, endorsement or validation.",
+    "Crossref deposited references supplement OpenAlex and are not all resolved to graph nodes.",
+    "Snapshot counts may differ from live provider counts; paper-level metadata is not manually verified."
+  ],
+  "seeds": [
+    {
+      "requested": "https://doi.org/10.5065/D6K64G2G",
+      "id": "https://openalex.org/W2169306628",
+      "openalex_reference_count": 28,
+      "openalex_cited_by_count": 70,
+      "citing_query_count": 68,
+      "citing_records_captured": 68
+    }
+  ],
+  "works": [
+    {
+      "id": "https://openalex.org/W133894003",
+      "doi": null,
+      "title": "Estimating wildfire behavior and effects",
+      "publication_year": 1976,
+      "type": "article",
+      "authors": [
+        "Frank A. Albini"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1531419578",
+      "doi": "https://doi.org/10.2737/rmrs-rp-4",
+      "title": "FARSITE: Fire Area Simulator-model development and evaluation",
+      "publication_year": 1998,
+      "type": "report",
+      "authors": [
+        "Mark A. Finney"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1549016463",
+      "doi": "https://doi.org/10.1002/2013gl057868",
+      "title": "Use of spatially refined satellite remote sensing fire detection data to initialize and evaluate coupled weather‐wildfire growth model simulations",
+      "publication_year": 2013,
+      "type": "article",
+      "authors": [
+        "Janice L. Coen",
+        "Wilfrid Schroeder"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1561894209",
+      "doi": "https://doi.org/10.1071/wf03043",
+      "title": "Description of a coupled atmosphere–fire model",
+      "publication_year": 2004,
+      "type": "article",
+      "authors": [
+        "Terry L. Clark",
+        "Janice L. Coen",
+        "Don J. Latham"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1571411223",
+      "doi": "https://doi.org/10.2737/rmrs-gtr-153",
+      "title": "Standard fire behavior fuel models: a comprehensive set for use with Rothermel's surface fire spread model",
+      "publication_year": 2005,
+      "type": "report",
+      "authors": [
+        "Joe H. Scott",
+        "Robert E. Burgan"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1956270533",
+      "doi": "https://doi.org/10.5065/d67w694v",
+      "title": "Source Code Documentation for the Clark-Hall Cloud-scale Model Code Version G3CH01",
+      "publication_year": 1996,
+      "type": "report",
+      "authors": [
+        "Clark, Terry",
+        "Hall, William",
+        "Coen, Janice"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1964653424",
+      "doi": "https://doi.org/10.1175/1520-0450(1996)035<1040:tdoscv>2.0.co;2",
+      "title": "The Design of Smooth, Conservative Vertical Grids for Interactive Grid Nesting with Stretching",
+      "publication_year": 1996,
+      "type": "article",
+      "authors": [
+        "Terry L. Clark",
+        "William D. Hall"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1966890000",
+      "doi": "https://doi.org/10.1175/1520-0469(1962)019<0173:saodas>2.0.co;2",
+      "title": "Scale Analysis of Deep and Shallow Convection in the Atmosphere",
+      "publication_year": 1962,
+      "type": "article",
+      "authors": [
+        "Yoshimitsu Ogura",
+        "Norman A. Phillips"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1975249766",
+      "doi": "https://doi.org/10.1175/1520-0469(1984)041<0329:sdwcit>2.0.co;2",
+      "title": "Severe Downslope Windstorm Calculations in Two and Three Spatial Dimensions Using Anelastic Interactive Grid Nesting: A Possible Mechanism for Gustiness",
+      "publication_year": 1984,
+      "type": "article",
+      "authors": [
+        "Terry L. Clark",
+        "Richard D. Farley"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1975883439",
+      "doi": "https://doi.org/10.1071/wf12194",
+      "title": "Simulation and thermal imaging of the 2006 Esperanza Wildfire in southern California: application of a coupled weather–wildland fire model",
+      "publication_year": 2014,
+      "type": "article",
+      "authors": [
+        "Janice L. Coen",
+        "Philip J. Riggan"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1998422116",
+      "doi": "https://doi.org/10.4324/9780203407219",
+      "title": "Boundary Layer Climates",
+      "publication_year": 2002,
+      "type": "book",
+      "authors": [
+        "T. R. Oke"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2003988906",
+      "doi": "https://doi.org/10.3402/tellusb.v14i2.13034",
+      "title": "On the numerical simulation of buoyant convection",
+      "publication_year": 1962,
+      "type": "article",
+      "authors": [
+        "Douglas K. Lilly"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2005089486",
+      "doi": "https://doi.org/10.1175/jamc-d-12-023.1",
+      "title": "WRF-Fire: Coupled Weather–Wildland Fire Modeling with the Weather Research and Forecasting Model",
+      "publication_year": 2012,
+      "type": "article",
+      "authors": [
+        "Janice L. Coen",
+        "Marques Cameron",
+        "John G. Michalakes",
+        "Edward G. Patton",
+        "Philip J. Riggan",
+        "Kara M. Yedinak"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2020969917",
+      "doi": "https://doi.org/10.1016/j.proci.2006.07.222",
+      "title": "Experimental study and large eddy simulation of effect of terrain slope on marginal burning in shrub fuel beds",
+      "publication_year": 2006,
+      "type": "article",
+      "authors": [
+        "Xiangyang Zhou",
+        "Shankar Mahalingam",
+        "David R. Weise"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2029012701",
+      "doi": "https://doi.org/10.1175/1520-0450(2004)043<1241:iiocdd>2.0.co;2",
+      "title": "Infrared Imagery of Crown-Fire Dynamics during FROSTFIRE",
+      "publication_year": 2004,
+      "type": "article",
+      "authors": [
+        "Janice L. Coen",
+        "Shankar Mahalingam",
+        "John W. Daily"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2045356894",
+      "doi": "https://doi.org/10.1175/1520-0469(1979)036<2191:nswatd>2.0.co;2",
+      "title": "Numerical Simulations with a Three-Dimensional Cloud Model: Lateral Boundary Condition Experiments and Multicellular Severe Storm Simulations",
+      "publication_year": 1979,
+      "type": "article",
+      "authors": [
+        "Terry L. Clark"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2055986463",
+      "doi": "https://doi.org/10.1111/j.1442-9993.1980.tb01243.x",
+      "title": "McArthur's fire‐danger meters expressed as equations",
+      "publication_year": 1980,
+      "type": "article",
+      "authors": [
+        "Ian R. Noble",
+        "A. Malcolm Gill",
+        "G. A. V. BARY"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2086763105",
+      "doi": "https://doi.org/10.1139/x07-094",
+      "title": "Reformulation of Rothermel’s wildland fire behaviour model for heterogeneous fuelbedsThis article is one of a selection of papers published in the Special Forum on the Fuel Characteristic Classification System.",
+      "publication_year": 2007,
+      "type": "article",
+      "authors": [
+        "David Sandberg",
+        "Cynthia L. Riccardi",
+        "Mark D. Schaaf"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2107625306",
+      "doi": "https://doi.org/10.1071/wf04047",
+      "title": "Simulation of the Big Elk Fire using coupled atmosphere–fire modeling",
+      "publication_year": 2005,
+      "type": "article",
+      "authors": [
+        "Janice L. Coen"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2130229379",
+      "doi": "https://doi.org/10.1002/2014jd021993",
+      "title": "The High Park fire: Coupled weather‐wildland fire model simulation of a windstorm‐driven wildfire in Colorado's Front Range",
+      "publication_year": 2015,
+      "type": "article",
+      "authors": [
+        "Janice L. Coen",
+        "Wilfrid Schroeder"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2131363206",
+      "doi": "https://doi.org/10.1071/wf9960177",
+      "title": "A Coupled Atmosphere-Fire Model: Role of the Convective Froude Number and Dynamic Fingering at the Fireline",
+      "publication_year": 1996,
+      "type": "article",
+      "authors": [
+        "TL Clark",
+        "MA Jenkins",
+        "Janice L. Coen",
+        "David R. Packham"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2142442301",
+      "doi": "https://doi.org/10.1175/bams-88-9-1369",
+      "title": "Observing the Dynamics of Wildland Grass Fires: FireFlux—A Field Validation Experiment",
+      "publication_year": 2007,
+      "type": "article",
+      "authors": [
+        "Craig B. Clements",
+        "Shiyuan Zhong",
+        "Scott L. Goodrick",
+        "Ju Li",
+        "Brian E. Potter",
+        "Xindi Bian",
+        "Warren E. Heilman",
+        "Joseph J. Charney",
+        "Ryan Perna",
+        "Meongdo Jang",
+        "Dae-Gyun Lee",
+        "M. Patel",
+        "Susan Street",
+        "Glenn Aumann"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2150479603",
+      "doi": "https://doi.org/10.1071/wf9950173",
+      "title": "Calibration of a Large Fuel Burnout Model",
+      "publication_year": 1995,
+      "type": "article",
+      "authors": [
+        "Frank A. Albini",
+        "JK Brown",
+        "ED Reinhardt",
+        "Roger D. Ottmar"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2162886934",
+      "doi": "https://doi.org/10.1139/x00-032",
+      "title": "Prediction of diurnal change in 10-h fuel stick moisture content",
+      "publication_year": 2000,
+      "type": "article",
+      "authors": [
+        "Ralph M. Nelson"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2163324173",
+      "doi": "https://doi.org/10.1139/x77-004",
+      "title": "Conditions for the start and spread of crown fire",
+      "publication_year": 1977,
+      "type": "article",
+      "authors": [
+        "C. E. Van Wagner"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2165515076",
+      "doi": "https://doi.org/10.1175/1520-0469(1997)054<1795:titoli>2.0.co;2",
+      "title": "Terrain-Induced Turbulence over Lantau Island: 7 June 1994 Tropical Storm Russ Case Study",
+      "publication_year": 1997,
+      "type": "article",
+      "authors": [
+        "Terry L. Clark",
+        "Teddie L. Keller",
+        "Janice L. Coen",
+        "Peter P. Neilley",
+        "Hsiao‐ming Hsu",
+        "William D. Hall"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2168795429",
+      "doi": "https://doi.org/10.1175/1520-0493(1963)091<0099:gcewtp>2.3.co;2",
+      "title": "GENERAL CIRCULATION EXPERIMENTS WITH THE PRIMITIVE EQUATIONS: I. THE BASIC EXPERIMENT*",
+      "publication_year": 1963,
+      "type": "article",
+      "authors": [
+        "Joseph Smagorinsky"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2169306628",
+      "doi": "https://doi.org/10.5065/d6k64g2g",
+      "title": "Modeling wildland fires : A description of the Coupled Atmosphere-Wildland Fire Environment model (CAWFE)",
+      "publication_year": 2013,
+      "type": "report",
+      "authors": [
+        "Janice L. Coen"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2170611232",
+      "doi": "https://doi.org/10.2737/int-gtr-122",
+      "title": "Aids to determining fuel models for estimating fire behavior",
+      "publication_year": 1982,
+      "type": "report",
+      "authors": [
+        "Hal E. Anderson"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2176221034",
+      "doi": "https://doi.org/10.1175/1520-0450(1996)035<0875:acamcf>2.0.co;2",
+      "title": "A Coupled Atmosphere–Fire Model: Convective Feedback on Fire-Line Dynamics",
+      "publication_year": 1996,
+      "type": "article",
+      "authors": [
+        "Terry L. Clark",
+        "Mary Ann Jenkins",
+        "Janice L. Coen",
+        "David R. Packham"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2181985981",
+      "doi": null,
+      "title": "Remote sensing fire and fuels in southern California",
+      "publication_year": 2011,
+      "type": "article",
+      "authors": [
+        "Philip J. Riggan",
+        "Lynn Wolden",
+        "Bob Tissell",
+        "David R. Weise",
+        "Janice L. Coen"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2521088150",
+      "doi": "https://doi.org/10.1002/wcc.428",
+      "title": "Climate–vegetation–fire interactions and feedbacks: trivial detail or major barrier to projecting the future of the Earth system?",
+      "publication_year": 2016,
+      "type": "article",
+      "authors": [
+        "Rebecca M. B. Harris",
+        "Tomas A. Remenyi",
+        "Grant James Williamson",
+        "Nathaniel L. Bindoff",
+        "David M. J. S. Bowman"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2734701929",
+      "doi": "https://doi.org/10.1134/s207004821704007x",
+      "title": "Numerical simulation of forest fire propagation based on modified two-dimensional model",
+      "publication_year": 2017,
+      "type": "article",
+      "authors": [
+        "Andrey Aleksandrovich Kuleshov",
+        "Elena Evgenievna Myshetskaya",
+        "Sergey Evgenyevich Yakush"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2749952670",
+      "doi": "https://doi.org/10.1071/wf16045",
+      "title": "Effect of two-way coupling on the calculation of forest fire spread: model development",
+      "publication_year": 2017,
+      "type": "article",
+      "authors": [
+        "A.M.G. Lopes",
+        "Luís Mário Ribeiro",
+        "Domingos Xavier Viegas",
+        "Jorge Rafael Nogueira Raposo"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2759272432",
+      "doi": "https://doi.org/10.1002/2017jb014412",
+      "title": "Distal Enhanced Sedimentation From Volcanic Plumes: Insights From the Secondary Mass Maxima in the 1992 Mount Spurr Fallout Deposits",
+      "publication_year": 2017,
+      "type": "article",
+      "authors": [
+        "Julia Eychenne",
+        "Alison C. Rust",
+        "K. V. Cashman",
+        "Wolfram Wobrock"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2791264373",
+      "doi": "https://doi.org/10.3390/fire1010006",
+      "title": "Some Requirements for Simulating Wildland Fire Behavior Using Insight from Coupled Weather—Wildland Fire Models",
+      "publication_year": 2018,
+      "type": "article",
+      "authors": [
+        "Janice L. Coen"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2797426387",
+      "doi": "https://doi.org/10.3390/atmos9050197",
+      "title": "A High Resolution Coupled Fire–Atmosphere Forecasting System to Minimize the Impacts of Wildland Fires: Applications to the Chimney Tops II Wildland Event",
+      "publication_year": 2018,
+      "type": "article",
+      "authors": [
+        "Pedro A. Jiménez",
+        "Domingo Muñoz‐Esparza",
+        "Branko Kosović"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2797430574",
+      "doi": "https://doi.org/10.1007/978-3-319-93701-4_56",
+      "title": "Assimilation of Fire Perimeters and Satellite Detections by Minimization of the Residual in a Fire Spread Model",
+      "publication_year": 2018,
+      "type": "conference-paper",
+      "authors": [
+        "Angel Farguell",
+        "James Haley",
+        "Adam Krzysztof Kochanski",
+        "Ana Cortés",
+        "Jan Mandel"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2799676624",
+      "doi": null,
+      "title": "e-Sanctuary: open multi-physics framework for modelling wildfire urban evacuation",
+      "publication_year": 2017,
+      "type": "book",
+      "authors": [
+        "Enrico Ronchi",
+        "S. Gwynne",
+        "Guillermo Rein",
+        "Rahul Wadhwani",
+        "Paolo Intini",
+        "Albin Bergstedt"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2802131880",
+      "doi": "https://doi.org/10.1016/j.rsase.2018.04.010",
+      "title": "Use of imaging spectroscopy and LIDAR to characterize fuels for fire behavior prediction",
+      "publication_year": 2018,
+      "type": "article",
+      "authors": [
+        "E. Natasha Stavros",
+        "Janice L. Coen",
+        "Birgit Peterson",
+        "Harshvardhan Singh",
+        "Kama Kennedy",
+        "Carlos M. Ramirez",
+        "David S. Schimel"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2804602498",
+      "doi": "https://doi.org/10.1002/eap.1752",
+      "title": "Deconstructing the King megafire",
+      "publication_year": 2018,
+      "type": "article",
+      "authors": [
+        "Janice L. Coen",
+        "E. Natasha Stavros",
+        "Josephine A. Fites‐Kaufman"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2903553092",
+      "doi": "https://doi.org/10.3390/atmos9120462",
+      "title": "The Generation and Forecast of Extreme Winds during the Origin and Progression of the 2017 Tubbs Fire",
+      "publication_year": 2018,
+      "type": "article",
+      "authors": [
+        "Janice L. Coen",
+        "Wilfrid Schroeder",
+        "Brad Quayle"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2912143647",
+      "doi": "https://doi.org/10.3390/atmos10020066",
+      "title": "The Fire and Smoke Model Evaluation Experiment—A Plan for Integrated, Large Fire–Atmosphere Field Campaigns",
+      "publication_year": 2019,
+      "type": "article",
+      "authors": [
+        "Susan J. Prichard",
+        "Narasimhan Larkin",
+        "Roger D. Ottmar",
+        "Nancy H. F. French",
+        "Kirk R. Baker",
+        "Tim Brown",
+        "Craig B. Clements",
+        "Matt Dickinson",
+        "Andrew Thomas Hudak",
+        "Adam Krzysztof Kochanski",
+        "Rod R. Linn",
+        "Yongqiang Liu",
+        "Brian E. Potter",
+        "William Mell",
+        "Danielle Tanzer",
+        "Shawn P. Urbanski",
+        "Adam C. Watts"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2915052705",
+      "doi": "https://doi.org/10.1139/cjfr-2018-0138",
+      "title": "A review of a new generation of wildfire–atmosphere modeling",
+      "publication_year": 2019,
+      "type": "article",
+      "authors": [
+        "Atoossa Bakhshaii",
+        "Edward A. Johnson"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2949228618",
+      "doi": "https://doi.org/10.1016/j.ssci.2019.06.009",
+      "title": "An open multi-physics framework for modelling wildland-urban interface fire evacuations",
+      "publication_year": 2019,
+      "type": "article",
+      "authors": [
+        "Enrico Ronchi",
+        "S. Gwynne",
+        "Guillermo Rein",
+        "Paolo Intini",
+        "Rahul Wadhwani"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2952772883",
+      "doi": "https://doi.org/10.1016/j.atmosenv.2019.06.049",
+      "title": "Lagrangian simulation of smoke plume from fire and validation using ground-based lidar and aircraft measurements",
+      "publication_year": 2019,
+      "type": "article",
+      "authors": [
+        "Enrico Ferrero",
+        "Stefano Alessandrini",
+        "Bret A. Anderson",
+        "Elena Tomasi",
+        "Pedro A. Jiménez",
+        "Scott Meech"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2960710220",
+      "doi": "https://doi.org/10.1071/wf18204",
+      "title": "Fire behaviour and smoke modelling: model improvement and measurement needs for next-generation smoke research and forecasting systems",
+      "publication_year": 2019,
+      "type": "article",
+      "authors": [
+        "Yongqiang Liu",
+        "Adam Krzysztof Kochanski",
+        "Kirk R. Baker",
+        "William Mell",
+        "Rodman Linn",
+        "Ronan Paugam",
+        "Jan Mandel",
+        "A. Fournier",
+        "Mary Ann Jenkins",
+        "Scott L. Goodrick",
+        "Gary L. Achtemeier",
+        "Fengjun Zhao",
+        "Roger D. Ottmar",
+        "Nancy H. F. French",
+        "Narasimhan K. Larkin",
+        "Timothy J. Brown",
+        "Andrew Thomas Hudak",
+        "Matthew B. Dickinson",
+        "Brian E. Potter",
+        "Craig B. Clements",
+        "Shawn P. Urbanski",
+        "Susan J. Prichard",
+        "Adam C. Watts",
+        "Derek J. McNamara"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2963470562",
+      "doi": null,
+      "title": "Modeling wildland fire behaviour using a multi-physics system on hpc platforms",
+      "publication_year": 2018,
+      "type": "dissertation",
+      "authors": [
+        "Angel Farguell"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2991020898",
+      "doi": "https://doi.org/10.48550/arxiv.1911.08288",
+      "title": "Smoke Sky -- Exploring New Frontiers of Unmanned Aerial Systems for Wildland Fire Science and Applications",
+      "publication_year": 2019,
+      "type": "preprint",
+      "authors": [
+        "E. Natasha Stavros",
+        "Ali–akbar Agha–mohammadi",
+        "Allen Sirota",
+        "Marco B. Quadrelli",
+        "Kamak Ebadi",
+        "Kyongsik Yun"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2998143009",
+      "doi": "https://doi.org/10.1016/j.envsoft.2019.104616",
+      "title": "QUIC-fire: A fast-running simulation tool for prescribed fire planning",
+      "publication_year": 2019,
+      "type": "article",
+      "authors": [
+        "Rodman Linn",
+        "Scott L. Goodrick",
+        "Sara Brambilla",
+        "Michael J. Brown",
+        "Richard S. Middleton",
+        "Joseph J. O’Brien",
+        "John Kevin Hiers"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3015870346",
+      "doi": "https://doi.org/10.1186/s42408-020-0070-8",
+      "title": "Prescribed fire science: the case for a refined research agenda",
+      "publication_year": 2020,
+      "type": "editorial",
+      "authors": [
+        "John Kevin Hiers",
+        "Joseph J. O’Brien",
+        "J. Morgan Varner",
+        "Bret W. Butler",
+        "Matthew B. Dickinson",
+        "James H. Furman",
+        "Michael R. Gallagher",
+        "David Godwin",
+        "Scott L. Goodrick",
+        "Sharon M. Hood",
+        "Andrew Thomas Hudak",
+        "Leda N. Kobziar",
+        "Rodman Linn",
+        "Eva Louise Loudermilk",
+        "Sarah McCaffrey",
+        "Kevin M. Robertson",
+        "Eric M. Rowell",
+        "Nicholas S. Skowronski",
+        "Adam C. Watts",
+        "Kara M. Yedinak"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3021907161",
+      "doi": "https://doi.org/10.1016/j.envpol.2020.114709",
+      "title": "Emission of atmospheric pollutants during forest fire in boreal region of China",
+      "publication_year": 2020,
+      "type": "article",
+      "authors": [
+        "Guo Linfei",
+        "Yuanfan Ma",
+        "Mulualem Tigabu",
+        "Xinbin Guo",
+        "Wenxia Zheng",
+        "Futao Guo"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3032925649",
+      "doi": "https://doi.org/10.3390/fire3020018",
+      "title": "The Impact of Fuel Treatments on Wildfire Behavior in North American Boreal Fuels: A Simulation Study Using FIRETEC",
+      "publication_year": 2020,
+      "type": "article",
+      "authors": [
+        "Ginny Marshall",
+        "Dan K. Thompson",
+        "Kerry Anderson",
+        "Brian N. Simpson",
+        "Rodman Linn",
+        "Dave Schroeder"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3034728704",
+      "doi": "https://doi.org/10.1016/j.jocs.2020.101152",
+      "title": "Computational modeling of extreme wildland fire events: A synthesis of scientific understanding with applications to forecasting, land management, and firefighter safety",
+      "publication_year": 2020,
+      "type": "article",
+      "authors": [
+        "Janice L. Coen",
+        "W. Schroeder",
+        "S. Conway",
+        "Leland Tarnay"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3118015348",
+      "doi": "https://doi.org/10.3390/atmos11121380",
+      "title": "Lessons Learned from Coupled Fire-Atmosphere Research and Implications for Operational Fire Prediction and Meteorological Products Provided by the Bureau of Meteorology to Australian Fire Agencies",
+      "publication_year": 2020,
+      "type": "article",
+      "authors": [
+        "Mika Peace",
+        "Joseph J. Charney",
+        "John Bally"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3130195234",
+      "doi": "https://doi.org/10.3390/atmos12020273",
+      "title": "A Multi-Fidelity Framework for Wildland Fire Behavior Simulations over Complex Terrain",
+      "publication_year": 2021,
+      "type": "article",
+      "authors": [
+        "Marcos Vanella",
+        "Kevin B. McGrattan",
+        "Randall McDermott",
+        "Glenn P. Forney",
+        "William Mell",
+        "Emanuele Gissi",
+        "Paolo Fiorucci"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3173104759",
+      "doi": "https://doi.org/10.1029/2021jd035203",
+      "title": "Chemical Tomography in a Fresh Wildland Fire Plume: A Large Eddy Simulation (LES) Study",
+      "publication_year": 2021,
+      "type": "article",
+      "authors": [
+        "Siyuan Wang",
+        "Matthew M. Coggon",
+        "Georgios I. Gkatzelis",
+        "C. Warneke",
+        "Ilann Bourgeois",
+        "Thomas B. Ryerson",
+        "Jeff Peischl",
+        "Patrick R. Veres",
+        "J. A. Neuman",
+        "Johnathan W. Hair",
+        "Taylor Shingler",
+        "Marta A. Fenn",
+        "Glenn S. Diskin",
+        "L. Greg Huey",
+        "Young Ro Lee",
+        "Eric C. Apel",
+        "Rebecca S. Hornbrook",
+        "Alan J. Hills",
+        "Samuel R. Hall",
+        "Kirk Ullmann",
+        "M. M. Bela",
+        "M. Trainer",
+        "Rajesh Kumar",
+        "John J. Orlando",
+        "F. Flocke",
+        "L. K. Emmons"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W37217007",
+      "doi": "https://doi.org/10.2737/int-rp-115",
+      "title": "A mathematical model for predicting fire spread in wildland fuels",
+      "publication_year": 1972,
+      "type": "report",
+      "authors": [
+        "Richard C. Rothermel"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4200123451",
+      "doi": "https://doi.org/10.3390/rs13234913",
+      "title": "Orthorectification of Helicopter-Borne High Resolution Experimental Burn Observation from Infra Red Handheld Imagers",
+      "publication_year": 2021,
+      "type": "article",
+      "authors": [
+        "Ronan Paugam",
+        "Martin J. Wooster",
+        "William Mell",
+        "Mélanie C. Rochoux",
+        "Jean‐Baptiste Filippi",
+        "Gernot Rücker",
+        "Olaf Frauenberger",
+        "Eckehard Lorenz",
+        "Wilfrid Schroeder",
+        "Bruce Main",
+        "Navashni Govender"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4211067219",
+      "doi": "https://doi.org/10.6028/nist.sp.1245",
+      "title": "Large Outdoor Fire Modeling (LOFM) workshop summary report",
+      "publication_year": 2019,
+      "type": "report",
+      "authors": [
+        "Randall McDermott",
+        "Nelson P. Bryner",
+        "Jon A. Heintz"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4220707409",
+      "doi": "https://doi.org/10.3390/rs14061447",
+      "title": "A Computationally Efficient Method for Updating Fuel Inputs for Wildfire Behavior Models Using Sentinel Imagery and Random Forest Classification",
+      "publication_year": 2022,
+      "type": "article",
+      "authors": [
+        "Amy L. DeCastro",
+        "Timothy W. Juliano",
+        "Branko Kosović",
+        "Hamed Ebrahimian",
+        "Jennifer K. Balch"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4232851031",
+      "doi": "https://doi.org/10.1007/s00477-021-02087-w",
+      "title": "Impact of geophysical and anthropogenic factors on wildfire size: a spatiotemporal data-driven risk assessment approach using statistical learning",
+      "publication_year": 2021,
+      "type": "article",
+      "authors": [
+        "Nima Masoudvaziri",
+        "Prasangsha Ganguly",
+        "Sayanti Mukherjee",
+        "Kang Sun"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4247433974",
+      "doi": "https://doi.org/10.36334/modsim.2015.a4.thomas",
+      "title": "Pyroconvective interaction of two merged fire lines: curvature effects and dynamic fire spread",
+      "publication_year": 2015,
+      "type": "conference-paper",
+      "authors": [
+        "Thomas, CM",
+        "Sharples, JJ",
+        "Evans, JP"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4251252885",
+      "doi": "https://doi.org/10.1016/j.jocs.2020.101226",
+      "title": "Computational modeling of extreme wildland fire events: A synthesis of scientific understanding with applications to forecasting, land management, and firefighter safety",
+      "publication_year": 2020,
+      "type": "article",
+      "authors": [
+        "Janice L. Coen",
+        "Wilfrid Schroeder",
+        "S Conway",
+        "Leland Tarnay"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4285280582",
+      "doi": "https://doi.org/10.1007/978-3-030-74568-4_11",
+      "title": "Transforming Wildfire Detection and Prediction Using New and Underused Sensor and Data Sources Integrated with Modeling",
+      "publication_year": 2022,
+      "type": "book-chapter",
+      "authors": [
+        "Janice L. Coen",
+        "Wilfrid Schroeder",
+        "Scott D. Rudlosky"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4290995054",
+      "doi": "https://doi.org/10.1007/978-3-030-87045-4_3",
+      "title": "Fire Behavior and Heat Release as Source Conditions for Smoke Modeling",
+      "publication_year": 2022,
+      "type": "book-chapter",
+      "authors": [
+        "Scott L. Goodrick",
+        "Leland Tarnay",
+        "Bret A. Anderson",
+        "Janice L. Coen",
+        "James H. Furman",
+        "Rodman Linn",
+        "Philip J. Riggan",
+        "Christopher C. Schmidt"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4302465738",
+      "doi": "https://doi.org/10.1007/978-3-030-87045-4",
+      "title": "Wildland Fire Smoke in the United States: A Scientific Assessment",
+      "publication_year": 2022,
+      "type": "book",
+      "authors": [
+        "David L. Peterson",
+        "Sarah McCaffrey",
+        "Toral Patel-Weynand"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4306178819",
+      "doi": "https://doi.org/10.1016/b978-0-12-820124-4.00009-8",
+      "title": "Overview of extreme weather events, impacts and forecasting techniques",
+      "publication_year": 2022,
+      "type": "book-chapter",
+      "authors": []
+    },
+    {
+      "id": "https://openalex.org/W4309154912",
+      "doi": "https://doi.org/10.1016/j.envsoft.2022.105579",
+      "title": "QUIC-URB and QUIC-fire extension to complex terrain: Development of a terrain-following coordinate system",
+      "publication_year": 2022,
+      "type": "article",
+      "authors": [
+        "David Robinson",
+        "Sara Brambilla",
+        "Michael J. Brown",
+        "Patrick Conry",
+        "Bryan Quaife",
+        "Rod R. Linn"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4377041315",
+      "doi": "https://doi.org/10.1029/2022gl101557",
+      "title": "Toward a Better Understanding of Wildfire Behavior in the Wildland‐Urban Interface: A Case Study of the 2021 Marshall Fire",
+      "publication_year": 2023,
+      "type": "article",
+      "authors": [
+        "Timothy W. Juliano",
+        "Neil P. Lareau",
+        "Maria E. B. Frediani",
+        "Kasra Shamsaei",
+        "Masih Eghdami",
+        "Karen Kosiba",
+        "Joshua M. Wurman",
+        "Amy L. DeCastro",
+        "Branko Kosović",
+        "Hamed Ebrahimian"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4379388866",
+      "doi": "https://doi.org/10.1016/j.envsoft.2023.105727",
+      "title": "The effect of terrain-influenced winds on fire spread in QUIC-Fire",
+      "publication_year": 2023,
+      "type": "article",
+      "authors": [
+        "David Robinson",
+        "Sara Brambilla",
+        "Julia Oliveto",
+        "Michael J. Brown",
+        "Adam Lee Atchley",
+        "Rodman Linn"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4386067708",
+      "doi": "https://doi.org/10.11159/htff23.191",
+      "title": "A GPU-Accelerated Hydrodynamics Solver for Atmosphere-Fire Interactions",
+      "publication_year": 2023,
+      "type": "conference-paper",
+      "authors": [
+        "Jhamieka Greenwood",
+        "Bryan Quaife"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4387718042",
+      "doi": "https://doi.org/10.1071/wf22225",
+      "title": "A high-resolution large-eddy simulation framework for wildland fire predictions using TensorFlow",
+      "publication_year": 2023,
+      "type": "article",
+      "authors": [
+        "Mengqing Wang",
+        "Matthias Ihme",
+        "Rod R. Linn",
+        "Yifan Chen",
+        "Vivian Yang",
+        "Fei Sha",
+        "Craig B. Clements",
+        "Jenna S. McDanold",
+        "John Anderson"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4393393692",
+      "doi": null,
+      "title": "Microphysique des nuages convectifs - Interactions aérosols-nuages-précipitations",
+      "publication_year": 2021,
+      "type": "dissertation",
+      "authors": [
+        "Céline Planche"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4399556858",
+      "doi": "https://doi.org/10.1016/j.envsoft.2024.106111",
+      "title": "A physics-based model of thermodynamically varying fuel moisture content for fire behavior prediction",
+      "publication_year": 2024,
+      "type": "article",
+      "authors": [
+        "Ritambhara Raj Dubey",
+        "Neda Yaghoobian"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4400199266",
+      "doi": "https://doi.org/10.3390/fire7070227",
+      "title": "A Framework for Conducting and Communicating Probabilistic Wildland Fire Forecasts",
+      "publication_year": 2024,
+      "type": "article",
+      "authors": [
+        "Janice L. Coen",
+        "Gary W. Johnson",
+        "J. Shane Romsos",
+        "David S. Saah"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4400819714",
+      "doi": "https://doi.org/10.1145/3658192",
+      "title": "Scintilla: Simulating Combustible Vegetation for Wildfires",
+      "publication_year": 2024,
+      "type": "article",
+      "authors": [
+        "Andrzej Kokosza",
+        "Helge Wrede",
+        "Daniel Gonzalez Esparza",
+        "Miłosz Makowski",
+        "Daoming Liu",
+        "Dominik Ludewig Michels",
+        "Sören Pirk",
+        "Wojtek Pałubicki"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4402068436",
+      "doi": "https://doi.org/10.5194/gmd-19-3035-2026",
+      "title": "The Community Fire Behavior model for coupled fire–atmosphere modeling: implementation in the Unified Forecast System",
+      "publication_year": 2026,
+      "type": "article",
+      "authors": [
+        "Pedro A. Jiménez",
+        "Maria E. B. Frediani",
+        "Masih Eghdami",
+        "Daniel Rosen",
+        "Michael J. Kavulich",
+        "Timothy W. Juliano"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4404984156",
+      "doi": "https://doi.org/10.1021/acs.est.4c05095",
+      "title": "Emulating Wildfire Plume Injection Using Machine Learning Trained by Large Eddy Simulation (LES)",
+      "publication_year": 2024,
+      "type": "article",
+      "authors": [
+        "Siyuan Wang"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4406087564",
+      "doi": "https://doi.org/10.1093/pnasnexus/pgae576",
+      "title": "Wildland fire entrainment: The missing link between wildland fire and its environment",
+      "publication_year": 2024,
+      "type": "article",
+      "authors": [
+        "Rodman Linn",
+        "John Kevin Hiers",
+        "Joseph J. O’Brien",
+        "Kara M. Yedinak",
+        "Chad M. Hoffman",
+        "Jesse Canfield",
+        "David Robinson",
+        "Scott L. Goodrick"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4410720404",
+      "doi": "https://doi.org/10.5194/gmd-2024-124-ac1",
+      "title": "Reply on RC1",
+      "publication_year": 2025,
+      "type": "peer-review",
+      "authors": [
+        "Pedro Jimenez"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4412006690",
+      "doi": "https://doi.org/10.1063/5.0268416",
+      "title": "Role of flow topology in wind-driven wildfire propagation",
+      "publication_year": 2025,
+      "type": "article",
+      "authors": [
+        "Siva Viknesh S.",
+        "Ali Tohidi",
+        "Fatemeh Afghah",
+        "Rob Stoll",
+        "Amirhossein Arzani"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4412806703",
+      "doi": "https://doi.org/10.1038/s44304-025-00132-0",
+      "title": "Dynamic fire-atmosphere interaction in the 2020 Montana Bridger Foothills Wildfire as revealed by WRF-SFIRE simulations",
+      "publication_year": 2025,
+      "type": "article",
+      "authors": [
+        "Kevin K. W. Cheung",
+        "Jason John Sharples",
+        "Dennis Del Favero",
+        "Carlos Cortes"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4414820533",
+      "doi": "https://doi.org/10.1029/2025jd043641",
+      "title": "High‐Fidelity Experimental Simulations of Atmospheric Flow Near Low‐Intensity Fires in a Wildland‐Urban Interface",
+      "publication_year": 2025,
+      "type": "article",
+      "authors": [
+        "Dongqi Lin",
+        "Marwan Katurji",
+        "Peyman Zawar‐Reza",
+        "Alena Malyarenko",
+        "Andrés Valencia",
+        "Jiawei Zhang"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7117486382",
+      "doi": "https://doi.org/10.5194/gmd-19-10897-2026",
+      "title": "Development of AC FIRE version 1.0: a mesoscale model with forest canopy and fire behavior submodels",
+      "publication_year": 2026,
+      "type": "article",
+      "authors": [
+        "Michael T. Kiefer",
+        "Shiyuan Zhong",
+        "Joseph J. Charney",
+        "Xindi Bian",
+        "Warren E. Heilman",
+        "Joseph Seitz",
+        "Nicholas S. Skowronski",
+        "Kenneth L. Clark",
+        "Michael R. Gallagher",
+        "Matthew M. Patterson",
+        "Jason A. Cole",
+        "E. Mueller",
+        "Xiaolin Hu"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7119487821",
+      "doi": "https://doi.org/10.48550/arxiv.2601.03449",
+      "title": "FIRE-VLM: A Vision-Language-Driven Reinforcement Learning Framework for UAV Wildfire Tracking in a Physics-Grounded Fire Digital Twin",
+      "publication_year": 2026,
+      "type": "preprint",
+      "authors": [
+        "Chris Webb",
+        "Mobin Habibpour",
+        "Mayamin Hamid Raha",
+        "Alireza Tavakkoli",
+        "Janice L. Coen",
+        "Fatemeh Afghah"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7127398366",
+      "doi": "https://doi.org/10.5194/gmd-19-1157-2026",
+      "title": "The Western United States Large Forest-Fire Stochastic Simulator (WULFFSS) 1.0: a monthly gridded forest-fire model using interpretable statistics",
+      "publication_year": 2026,
+      "type": "article",
+      "authors": [
+        "A. Park Williams",
+        "Winslow D. Hansen",
+        "Caroline S. Juang",
+        "John T. Abatzoglou",
+        "Volker Christian Radeloff",
+        "Bowen Wang",
+        "Jazlynn S Hall",
+        "Jatan Buch",
+        "Gavin D. Madakumbura"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7134181213",
+      "doi": "https://doi.org/10.1016/j.firesaf.2026.104675",
+      "title": "An intercomparison of wildfire spread models in Fire Dynamics Simulator (FDS) using FireFlux II experiment",
+      "publication_year": 2026,
+      "type": "article",
+      "authors": [
+        "Yu Jeong Kim",
+        "Ali Tohidi",
+        "Mario Miguel Valero",
+        "Craig B. Clements"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7142195502",
+      "doi": "https://doi.org/10.1016/j.agrformet.2026.111141",
+      "title": "Effects of slope steepness and cross-slope wind speed on fire spreading behavior for various vegetation",
+      "publication_year": 2026,
+      "type": "article",
+      "authors": [
+        "Jaemyeong Mango Seo",
+        "Alexander Jon Josephson",
+        "Adam Lee Atchley",
+        "Julia Oliveto",
+        "Rodman Linn"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7160082626",
+      "doi": "https://doi.org/10.1071/wf25133",
+      "title": "Leveraging drone-based thermal imagery and artificial intelligence to advance wildland fire behavior quantification and prediction",
+      "publication_year": 2026,
+      "type": "article",
+      "authors": [
+        "Phinehas Lampman",
+        "Eric M. Rowell",
+        "Adam Krzysztof Kochanski",
+        "Jan U.H. Eitel",
+        "Jason W. Karl",
+        "Leda N. Kobziar"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7160539385",
+      "doi": "https://doi.org/10.1088/3049-4753/aea163",
+      "title": "Enabling real-time training of a wildfire-to-smoke map with multilinear operators",
+      "publication_year": 2026,
+      "type": "article",
+      "authors": [
+        "Zachary Morrow",
+        "Joseph L. Crockett",
+        "John Davis Jakeman",
+        "Daniel Krofcheck"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7165086578",
+      "doi": null,
+      "title": "Multiscale Modelling of Biological Systems: A Computational Approach to Studying Natural Phenomena from Cellular to Ecological Levels",
+      "publication_year": 2024,
+      "type": "dissertation",
+      "authors": [
+        "Andrzej Kokosza"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7168088282",
+      "doi": "https://doi.org/10.1007/978-3-031-59212-6_103",
+      "title": "Modeling of Wildland Fires and WUI Fires",
+      "publication_year": 2026,
+      "type": "book-chapter",
+      "authors": [
+        "Chris Lautenberger",
+        "Maria Theodori",
+        "Delaney Seeburger"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7172429623",
+      "doi": "https://doi.org/10.1109/wacvw68408.2026.00161",
+      "title": "FIRE-VLM: A Vision-Language-Driven Reinforcement Learning Framework for UAV Wildfire Tracking in a Physics-Grounded Fire Digital Twin",
+      "publication_year": 2026,
+      "type": "conference-paper",
+      "authors": [
+        "Chris Webb",
+        "Mobin Habibpour",
+        "Mayamin Hamid Raha",
+        "Ali Reza Tavakkoli",
+        "Janice L. Coen",
+        "Fatemeh Afghah"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7202292362",
+      "doi": "https://doi.org/10.48550/arxiv.2608.11100",
+      "title": "WildFireGS: Physics-Based Wildfire Simulation in Large-Scale Semantics-Enriched Gaussian Splatting Forest Scenes",
+      "publication_year": 2026,
+      "type": "preprint",
+      "authors": [
+        "Nienke Driessen",
+        "Joris Rijsdijk",
+        "Sören Pirk",
+        "Wojtek Pałubicki",
+        "Dominik Ludewig Michels",
+        "Michael Weinmann"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7203740021",
+      "doi": "https://doi.org/10.1186/s42408-026-00566-5",
+      "title": "Towards a fit-for-purpose fire simulator ecosystem",
+      "publication_year": 2026,
+      "type": "review",
+      "authors": [
+        "Hamish G. Clarke",
+        "Kate A. Parkins",
+        "Erica Marshall",
+        "Alexander I. Filkov",
+        "Timothy Neale",
+        "Gabrielle Miller",
+        "Thomas Duff",
+        "C. Symon",
+        "Trent D. Penman"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7214086193",
+      "doi": "https://doi.org/10.5194/egusphere-2026-5430-ac1",
+      "title": "Reply on CEC1",
+      "publication_year": 2026,
+      "type": "peer-review",
+      "authors": [
+        "Ye Liu"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "citing": "https://openalex.org/W1549016463",
+      "cited": "https://openalex.org/W2169306628"
+    },
+    {
+      "citing": "https://openalex.org/W1975883439",
+      "cited": "https://openalex.org/W2169306628"
+    },
+    {
+      "citing": "https://openalex.org/W2130229379",
+      "cited": "https://openalex.org/W2169306628"
+    },
+    {
+      "citing": "https://openalex.org/W2169306628",
+      "cited": "https://openalex.org/W133894003"
+    },
+    {
+      "citing": "https://openalex.org/W2169306628",
+      "cited": "https://openalex.org/W1531419578"
+    },
+    {
+      "citing": "https://openalex.org/W2169306628",
+      "cited": "https://openalex.org/W1561894209"
+    },
+    {
+      "citing": "https://openalex.org/W2169306628",
+      "cited": "https://openalex.org/W1571411223"
+    },
+    {
+      "citing": "https://openalex.org/W2169306628",
+      "cited": "https://openalex.org/W1956270533"
+    },
+    {
+      "citing": "https://openalex.org/W2169306628",
+      "cited": "https://openalex.org/W1964653424"
+    },
+    {
+      "citing": "https://openalex.org/W2169306628",
+      "cited": "https://openalex.org/W1966890000"
+    },
+    {
+      "citing": "https://openalex.org/W2169306628",
+      "cited": "https://openalex.org/W1975249766"
+    },
+    {
+      "citing": "https://openalex.org/W2169306628",
+      "cited": "https://openalex.org/W1998422116"
+    },
+    {
+      "citing": "https://openalex.org/W2169306628",
+      "cited": "https://openalex.org/W2003988906"
+    },
+    {
+      "citing": "https://openalex.org/W2169306628",
+      "cited": "https://openalex.org/W2005089486"
+    },
+    {
+      "citing": "https://openalex.org/W2169306628",
+      "cited": "https://openalex.org/W2020969917"
+    },
+    {
+      "citing": "https://openalex.org/W2169306628",
+      "cited": "https://openalex.org/W2029012701"
+    },
+    {
+      "citing": "https://openalex.org/W2169306628",
+      "cited": "https://openalex.org/W2045356894"
+    },
+    {
+      "citing": "https://openalex.org/W2169306628",
+      "cited": "https://openalex.org/W2055986463"
+    },
+    {
+      "citing": "https://openalex.org/W2169306628",
+      "cited": "https://openalex.org/W2086763105"
+    },
+    {
+      "citing": "https://openalex.org/W2169306628",
+      "cited": "https://openalex.org/W2107625306"
+    },
+    {
+      "citing": "https://openalex.org/W2169306628",
+      "cited": "https://openalex.org/W2131363206"
+    },
+    {
+      "citing": "https://openalex.org/W2169306628",
+      "cited": "https://openalex.org/W2142442301"
+    },
+    {
+      "citing": "https://openalex.org/W2169306628",
+      "cited": "https://openalex.org/W2150479603"
+    },
+    {
+      "citing": "https://openalex.org/W2169306628",
+      "cited": "https://openalex.org/W2162886934"
+    },
+    {
+      "citing": "https://openalex.org/W2169306628",
+      "cited": "https://openalex.org/W2163324173"
+    },
+    {
+      "citing": "https://openalex.org/W2169306628",
+      "cited": "https://openalex.org/W2165515076"
+    },
+    {
+      "citing": "https://openalex.org/W2169306628",
+      "cited": "https://openalex.org/W2168795429"
+    },
+    {
+      "citing": "https://openalex.org/W2169306628",
+      "cited": "https://openalex.org/W2170611232"
+    },
+    {
+      "citing": "https://openalex.org/W2169306628",
+      "cited": "https://openalex.org/W2176221034"
+    },
+    {
+      "citing": "https://openalex.org/W2169306628",
+      "cited": "https://openalex.org/W2181985981"
+    },
+    {
+      "citing": "https://openalex.org/W2169306628",
+      "cited": "https://openalex.org/W37217007"
+    },
+    {
+      "citing": "https://openalex.org/W2521088150",
+      "cited": "https://openalex.org/W2169306628"
+    },
+    {
+      "citing": "https://openalex.org/W2734701929",
+      "cited": "https://openalex.org/W2169306628"
+    },
+    {
+      "citing": "https://openalex.org/W2749952670",
+      "cited": "https://openalex.org/W2169306628"
+    },
+    {
+      "citing": "https://openalex.org/W2759272432",
+      "cited": "https://openalex.org/W2169306628"
+    },
+    {
+      "citing": "https://openalex.org/W2791264373",
+      "cited": "https://openalex.org/W2169306628"
+    },
+    {
+      "citing": "https://openalex.org/W2797426387",
+      "cited": "https://openalex.org/W2169306628"
+    },
+    {
+      "citing": "https://openalex.org/W2797430574",
+      "cited": "https://openalex.org/W2169306628"
+    },
+    {
+      "citing": "https://openalex.org/W2799676624",
+      "cited": "https://openalex.org/W2169306628"
+    },
+    {
+      "citing": "https://openalex.org/W2802131880",
+      "cited": "https://openalex.org/W2169306628"
+    },
+    {
+      "citing": "https://openalex.org/W2804602498",
+      "cited": "https://openalex.org/W2169306628"
+    },
+    {
+      "citing": "https://openalex.org/W2903553092",
+      "cited": "https://openalex.org/W2169306628"
+    },
+    {
+      "citing": "https://openalex.org/W2912143647",
+      "cited": "https://openalex.org/W2169306628"
+    },
+    {
+      "citing": "https://openalex.org/W2915052705",
+      "cited": "https://openalex.org/W2169306628"
+    },
+    {
+      "citing": "https://openalex.org/W2949228618",
+      "cited": "https://openalex.org/W2169306628"
+    },
+    {
+      "citing": "https://openalex.org/W2952772883",
+      "cited": "https://openalex.org/W2169306628"
+    },
+    {
+      "citing": "https://openalex.org/W2960710220",
+      "cited": "https://openalex.org/W2169306628"
+    },
+    {
+      "citing": "https://openalex.org/W2963470562",
+      "cited": "https://openalex.org/W2169306628"
+    },
+    {
+      "citing": "https://openalex.org/W2991020898",
+      "cited": "https://openalex.org/W2169306628"
+    },
+    {
+      "citing": "https://openalex.org/W2998143009",
+      "cited": "https://openalex.org/W2169306628"
+    },
+    {
+      "citing": "https://openalex.org/W3015870346",
+      "cited": "https://openalex.org/W2169306628"
+    },
+    {
+      "citing": "https://openalex.org/W3021907161",
+      "cited": "https://openalex.org/W2169306628"
+    },
+    {
+      "citing": "https://openalex.org/W3032925649",
+      "cited": "https://openalex.org/W2169306628"
+    },
+    {
+      "citing": "https://openalex.org/W3034728704",
+      "cited": "https://openalex.org/W2169306628"
+    },
+    {
+      "citing": "https://openalex.org/W3118015348",
+      "cited": "https://openalex.org/W2169306628"
+    },
+    {
+      "citing": "https://openalex.org/W3130195234",
+      "cited": "https://openalex.org/W2169306628"
+    },
+    {
+      "citing": "https://openalex.org/W3173104759",
+      "cited": "https://openalex.org/W2169306628"
+    },
+    {
+      "citing": "https://openalex.org/W4200123451",
+      "cited": "https://openalex.org/W2169306628"
+    },
+    {
+      "citing": "https://openalex.org/W4211067219",
+      "cited": "https://openalex.org/W2169306628"
+    },
+    {
+      "citing": "https://openalex.org/W4220707409",
+      "cited": "https://openalex.org/W2169306628"
+    },
+    {
+      "citing": "https://openalex.org/W4232851031",
+      "cited": "https://openalex.org/W2169306628"
+    },
+    {
+      "citing": "https://openalex.org/W4247433974",
+      "cited": "https://openalex.org/W2169306628"
+    },
+    {
+      "citing": "https://openalex.org/W4251252885",
+      "cited": "https://openalex.org/W2169306628"
+    },
+    {
+      "citing": "https://openalex.org/W4285280582",
+      "cited": "https://openalex.org/W2169306628"
+    },
+    {
+      "citing": "https://openalex.org/W4290995054",
+      "cited": "https://openalex.org/W2169306628"
+    },
+    {
+      "citing": "https://openalex.org/W4302465738",
+      "cited": "https://openalex.org/W2169306628"
+    },
+    {
+      "citing": "https://openalex.org/W4306178819",
+      "cited": "https://openalex.org/W2169306628"
+    },
+    {
+      "citing": "https://openalex.org/W4309154912",
+      "cited": "https://openalex.org/W2169306628"
+    },
+    {
+      "citing": "https://openalex.org/W4377041315",
+      "cited": "https://openalex.org/W2169306628"
+    },
+    {
+      "citing": "https://openalex.org/W4379388866",
+      "cited": "https://openalex.org/W2169306628"
+    },
+    {
+      "citing": "https://openalex.org/W4386067708",
+      "cited": "https://openalex.org/W2169306628"
+    },
+    {
+      "citing": "https://openalex.org/W4387718042",
+      "cited": "https://openalex.org/W2169306628"
+    },
+    {
+      "citing": "https://openalex.org/W4393393692",
+      "cited": "https://openalex.org/W2169306628"
+    },
+    {
+      "citing": "https://openalex.org/W4399556858",
+      "cited": "https://openalex.org/W2169306628"
+    },
+    {
+      "citing": "https://openalex.org/W4400199266",
+      "cited": "https://openalex.org/W2169306628"
+    },
+    {
+      "citing": "https://openalex.org/W4400819714",
+      "cited": "https://openalex.org/W2169306628"
+    },
+    {
+      "citing": "https://openalex.org/W4402068436",
+      "cited": "https://openalex.org/W2169306628"
+    },
+    {
+      "citing": "https://openalex.org/W4404984156",
+      "cited": "https://openalex.org/W2169306628"
+    },
+    {
+      "citing": "https://openalex.org/W4406087564",
+      "cited": "https://openalex.org/W2169306628"
+    },
+    {
+      "citing": "https://openalex.org/W4410720404",
+      "cited": "https://openalex.org/W2169306628"
+    },
+    {
+      "citing": "https://openalex.org/W4412006690",
+      "cited": "https://openalex.org/W2169306628"
+    },
+    {
+      "citing": "https://openalex.org/W4412806703",
+      "cited": "https://openalex.org/W2169306628"
+    },
+    {
+      "citing": "https://openalex.org/W4414820533",
+      "cited": "https://openalex.org/W2169306628"
+    },
+    {
+      "citing": "https://openalex.org/W7117486382",
+      "cited": "https://openalex.org/W2169306628"
+    },
+    {
+      "citing": "https://openalex.org/W7119487821",
+      "cited": "https://openalex.org/W2169306628"
+    },
+    {
+      "citing": "https://openalex.org/W7127398366",
+      "cited": "https://openalex.org/W2169306628"
+    },
+    {
+      "citing": "https://openalex.org/W7134181213",
+      "cited": "https://openalex.org/W2169306628"
+    },
+    {
+      "citing": "https://openalex.org/W7142195502",
+      "cited": "https://openalex.org/W2169306628"
+    },
+    {
+      "citing": "https://openalex.org/W7160082626",
+      "cited": "https://openalex.org/W2169306628"
+    },
+    {
+      "citing": "https://openalex.org/W7160539385",
+      "cited": "https://openalex.org/W2169306628"
+    },
+    {
+      "citing": "https://openalex.org/W7165086578",
+      "cited": "https://openalex.org/W2169306628"
+    },
+    {
+      "citing": "https://openalex.org/W7168088282",
+      "cited": "https://openalex.org/W2169306628"
+    },
+    {
+      "citing": "https://openalex.org/W7172429623",
+      "cited": "https://openalex.org/W2169306628"
+    },
+    {
+      "citing": "https://openalex.org/W7202292362",
+      "cited": "https://openalex.org/W2169306628"
+    },
+    {
+      "citing": "https://openalex.org/W7203740021",
+      "cited": "https://openalex.org/W2169306628"
+    },
+    {
+      "citing": "https://openalex.org/W7214086193",
+      "cited": "https://openalex.org/W2169306628"
+    }
+  ],
+  "crossref_deposits": [
+    {
+      "seed_id": "https://openalex.org/W2169306628",
+      "doi": "10.5065/d6k64g2g",
+      "status": "not indexed by Crossref",
+      "references": []
+    }
+  ]
+}

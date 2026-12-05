@@ -4,6 +4,7 @@ site_url: https://burnament.github.io/cawfe/
 repo_url: https://github.com/Burnament/cawfe
 repo_name: Burnament/cawfe
 nav:
+  - Native execution and accounting: native.md
   - Agents: agents.md
   - Overview: index.md
   - Model guide: model.md
